@@ -1,0 +1,192 @@
+#titulo {
+    color: tomato;
+}
+
+p.texto {
+    color: slateblue;
+}
+
+p.especial {
+    color: mediumseagreen;
+}
+
+div p {
+    color: aquamarine;
+}
+
+div h2,
+h3 {
+    color: brown;
+}
+
+* {
+    font-size: 24px;
+    color: black;
+    /* Solo se aplica siempre y cuando no se haya especificado antes */
+}
+
+/* .color {
+    color: #FF0000;
+} */
+
+/* .color {
+    color: rgb(0, 255, 255);
+} */
+
+.color {
+    /* border: 5px black solid; */
+    /* 
+        dotted
+        dashed
+        solid
+        double
+        groove
+        ridge
+        inset
+        outset
+        none
+        hidden
+        inherit
+    */
+    border-style: solid;
+    border-color: blue;
+    border-radius: 5px;
+    border-width: 1rem;
+}
+
+#fondo {
+    background-color: rgba(255, 0, 0); /* Color de fondo con opacidad */
+    /*opacity: 0.3; /*Opacidad del elemento completo */
+    height: 200px;
+    background: #F00 url('./img/coffee.jpg') repeat-y center bottom / 100px 100px;
+}
+
+.margen {
+    background-color: chocolate;
+    margin: 15px; /* top right bottom left */
+    padding: 30px 15px 5px; /* top right bottom left */
+    border: solid 1px black;
+    height: 200px;
+    width: 50px;
+    overflow: scroll;
+    outline: 1px solid red;
+}
+
+.text {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: justify;
+    text-decoration: overline;
+    text-shadow: 3px 5px 5px blue;
+}
+
+a:link {
+    color: blueviolet;
+}
+
+a:visited {
+    color: gray;
+}
+
+a:hover {
+    color: yellow;
+}
+
+a:active {
+    color: red;
+}
+
+ul {
+    background-color: cyan;
+    list-style-type: georgian;
+    /* padding-left: 0; */
+    /* list-style-position: inside; */
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: solid 1px #CCC;
+    padding: 5px;
+}
+
+th {
+    background-color: tomato;
+    color: white;
+    text-align: left;
+}
+
+tr:nth-child(even) {
+    background-color: #F2F2F2;
+}
+
+tr:hover {
+    background-color: lightgray;
+    cursor: pointer;
+}
+
+span {
+    display: block;
+    /*display: none; */ /* Oculta el elemento */
+    /*visibility: hidden; */ /* Oculta el elemento pero sigue ocupando espacio */
+    max-width: 300px;
+    background-color: red;
+}
+
+.inline {
+    display: inline;
+}
+
+/*
+etiquetas html que por defecto vienen con un display de inline son:
+- span
+- a
+- img
+*/
+
+#position { /* Important! */
+    /*position: static; */ /* Por default todos los elementos html */
+    /*position: relative; */ /* Sirve para posicionar un elemento respecto a su posición original */
+    /*position: fixed; */ /* Sirve para posicionar un elemento respecto a la ventana del navegador */
+    /*position: absolute; */ /* Sirve para posicionar un elemento respecto a su primer contenedor padre que tenga position relative, fixed o absolute */
+    position: sticky; /* Sirve para posicionar un elemento respecto a su posición original hasta que se alcance un punto de scroll definido */
+    left: 20px;
+    top: 25px;
+}
+
+.left {
+    float: left;
+    width: 100px;
+    height: 100px;
+}
+
+.right {
+    float: right;
+    /* width: 100px; */
+}
+
+.container {
+    height: 200px;
+}
+
+.column {
+    margin: 0;
+    padding: 10px 0;
+    width: 33.3%;
+}
+
+.inline-block {
+    display: inline-block;
+    height: 55px;
+    background-color: red;
+}
+
+.center {
+    padding: 50px 0;
+    text-align: center;
+    width: 200px;
+    margin: 0 auto;
+    background-color: aqua;
+}
